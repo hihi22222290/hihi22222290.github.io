@@ -1,18 +1,8 @@
-[
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "com.grandparkfood.app",
-      "sha256_cert_fingerprints": ["6F:0C:66:82:50:20:DE:C3:E9:80:AA:9B:00:6B:28:0A:D9:52:08:25:9B:E5:9B:AB:66:72:2D:68:C3:03:CA:84"]
-    }
-  },
-  {
-    "relation": ["delegate_permission/common.handle_all_urls"],
-    "target": {
-      "namespace": "android_app",
-      "package_name": "io.github.hihi22222290.twa",
-      "sha256_cert_fingerprints": ["CE:37:3B:1B:1D:B7:39:E3:E4:97:ED:1D:09:C8:71:5E:63:D1:FF:3A:64:46:AC:DE:E0:FD:1A:28:59:E5:2E:C6"]
-    }
-  }
-]
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.hihi22222290.gpfood",
+        "sha256_cert_fingerprints": ["CA:7D:30:55:A5:69:5F:92:9D:36:DA:03:67:BA:7F:13:8F:CB:63:99:8D:BB:53:48:A0:D0:06:C1:1C:51:BB:FD"]
+      }
+    }]
